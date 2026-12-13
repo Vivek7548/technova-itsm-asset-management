@@ -74,3 +74,20 @@ technova-itsm-asset-management/
 │   ├── 03_executive_dashboard.png
 │   └── 04_atf_test_results.png
 └── README.md
+
+
+5. Deployment & Migration Guide (Update Set)
+Download update-sets/TechNova_IT_Asset_Management_v1.0.xml from this repository.
+
+In the target ServiceNow instance, navigate to System Update Sets → Retrieved Update Sets.
+
+Click Import Update Set from XML, upload the file, and open the imported record.
+
+Click Preview Update Set, resolve any preview warnings if present, and click Commit Update Set.
+
+Navigate to Automated Test Framework → Tests, open TechNova - Verify Asset Request & Manager Auto-Populate, and click Run Test to verify post-deployment health.
+
+6. Author
+Vivek Deshmukh — ServiceNow Developer & Administrator
+
+Built as a comprehensive 60-day production-grade ServiceNow ITSM engineering capstone.
