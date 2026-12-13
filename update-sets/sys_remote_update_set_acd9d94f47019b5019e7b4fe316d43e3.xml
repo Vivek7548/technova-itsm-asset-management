@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-12-13 16:40:27">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>TechNova IT Asset Management v1.0</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>a6d4a88747895b5019e7b4fe316d4353</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>acd9d94f47019b5019e7b4fe316d43e3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_section_2bbb637e47c15b5019e7b4fe316d43bd</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="2bbb637e47c15b5019e7b4fe316d43bd" sys_domain="global" table="par_dashboard_tab" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>.begin_split</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:39:30</sys_created_on><sys_id>e3bb637e47c15b5019e7b4fe316d43cb</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="par_dashboard_tab" sys_domain="global" view="Default view">2bbb637e47c15b5019e7b4fe316d43bd</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:39:30</sys_updated_on><sys_user/><type>.begin_split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>sys_domain</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:39:30</sys_created_on><sys_id>2bbb637e47c15b5019e7b4fe316d43cc</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="par_dashboard_tab" sys_domain="global" view="Default view">2bbb637e47c15b5019e7b4fe316d43bd</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:39:30</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>background_color</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:39:30</sys_created_on><sys_id>e3bb637e47c15b5019e7b4fe316d43cd</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="par_dashboard_tab" sys_domain="global" view="Default view">2bbb637e47c15b5019e7b4fe316d43bd</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:39:30</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>dashboard</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:39:30</sys_created_on><sys_id>afbb637e47c15b5019e7b4fe316d43cd</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="par_dashboard_tab" sys_domain="global" view="Default view">2bbb637e47c15b5019e7b4fe316d43bd</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:39:30</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>4</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:39:30</sys_created_on><sys_id>6bbb637e47c15b5019e7b4fe316d43ce</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="par_dashboard_tab" sys_domain="global" view="Default view">2bbb637e47c15b5019e7b4fe316d43bd</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:39:30</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>sys_scope</element><position>5</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:39:30</sys_created_on><sys_id>27bb637e47c15b5019e7b4fe316d43cf</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="par_dashboard_tab" sys_domain="global" view="Default view">2bbb637e47c15b5019e7b4fe316d43bd</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:39:30</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>order</element><position>6</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:39:30</sys_created_on><sys_id>ffbb637e47c15b5019e7b4fe316d43cf</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="par_dashboard_tab" sys_domain="global" view="Default view">2bbb637e47c15b5019e7b4fe316d43bd</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:39:30</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>active</element><position>7</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:39:30</sys_created_on><sys_id>bbbb637e47c15b5019e7b4fe316d43d0</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="par_dashboard_tab" sys_domain="global" view="Default view">2bbb637e47c15b5019e7b4fe316d43bd</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:39:30</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.end_split</element><position>8</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:39:30</sys_created_on><sys_id>77bb637e47c15b5019e7b4fe316d43d1</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="par_dashboard_tab" sys_domain="global" view="Default view">2bbb637e47c15b5019e7b4fe316d43bd</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:39:30</sys_updated_on><sys_user/><type>.end_split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>name</element><position>9</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:39:30</sys_created_on><sys_id>33bb637e47c15b5019e7b4fe316d43d2</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="par_dashboard_tab" sys_domain="global" view="Default view">2bbb637e47c15b5019e7b4fe316d43bd</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:39:30</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>par_dashboard_tab</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:39:30</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>2bbb637e47c15b5019e7b4fe316d43bd</sys_id><sys_mod_count>0</sys_mod_count><sys_name>par_dashboard_tab</sys_name><sys_overrides/><sys_package display_value="Glide PAR Seismic Dashboards" source="com.snc.par.dashboards">bb265a4f3c3b031054699bda642808ef</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ui_section_2bbb637e47c15b5019e7b4fe316d43bd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:39:30</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+<payload_hash>-1879260143</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>20d9d94f47019b5019e7b4fe316d43ea</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e8ea1480000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table>par_dashboard_tab</table>
+<target_name>PAR Dashboard Tab</target_name>
+<type>Form Layout</type>
+<update_domain>global</update_domain>
+<update_guid>3fbb637e5cc15b508c11077c8013f6e1</update_guid>
+<update_guid_history>3fbb637e5cc15b508c11077c8013f6e1:-1879260143,2fbb637e7ac15b507413ec8837e079c2:-1975710097</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_tab_6e0a2f7a47c15b5019e7b4fe316d4374</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab"><par_dashboard_tab action="INSERT_OR_UPDATE"><active>true</active><background_color/><dashboard display_value="TechNova IT Asset Overview">260a2f3a47c15b5019e7b4fe316d43d4</dashboard><name>TechNova Requests by State</name><order>0</order><sys_class_name>par_dashboard_tab</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:32:03</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>6e0a2f7a47c15b5019e7b4fe316d4374</sys_id><sys_mod_count>1</sys_mod_count><sys_name>TechNova Requests by State</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>par_dashboard_tab_6e0a2f7a47c15b5019e7b4fe316d4374</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:44:54</sys_updated_on></par_dashboard_tab></record_update>]]></payload>
+<payload_hash>-1471521195</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>24d9d94f47019b5019e7b4fe316d43e6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e9390070000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table/>
+<target_name>TechNova Requests by State</target_name>
+<type>PAR Dashboard Tab</type>
+<update_domain>global</update_domain>
+<update_guid>a6fc2bfe52c15b509f0509365a66c790</update_guid>
+<update_guid_history>a6fc2bfe52c15b509f0509365a66c790:-1471521195,2e0a2f7a77c15b50bfe53885b447b877:-1075355961</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_widget_72fc2bfe47c15b5019e7b4fe316d43a1</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">aa0a2f7a47c15b5019e7b4fe316d4379</canvas><component display_value="Vertical bar">23051643b7e03010097cb81cde11a910</component><component_props>{"configVersion":"30.0.14","chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":false,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"showPercentageOfTotalInTooltip":true,"yAxisHidden":false,"xAxisHidden":false,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"TechNova Asset Request","sourceType":"table","tableOrViewName":"u_technova_asset_request","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV1X3RlY2hub3ZhX2Fzc2V0X3JlcXVlc3QxNzk3MTUxNDA5NjEz","dataCategories":["trend","group","simple"]}],"showHeader":true,"supportsTableView":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV1X3RlY2hub3ZhX2Fzc2V0X3JlcXVlc3QxNzk3MTUxNDA5NjEz","id":"2f849b17-4d33-4b44-b948-94293d7c017f","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV1X3RlY2hub3ZhX2Fzc2V0X3JlcXVlc3QxNzk3MTUxNDA5NjEz","groupByField":"u_request_type","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"filterPerMetric":[],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"611dba3e1308d8","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"periodOverPeriod":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"showExtendedErrorMessages":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{}}</component_props><h>12</h><name/><required_translations>[{"comment":"","message":"TechNova Asset Request","code":"PAR_DASHBOARD.aa0a2f7a47c15b5019e7b4fe316d4379.72fc2bfe47c15b5019e7b4fe316d43a1"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.aa0a2f7a47c15b5019e7b4fe316d4379.72fc2bfe47c15b5019e7b4fe316d43a1"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.aa0a2f7a47c15b5019e7b4fe316d4379.72fc2bfe47c15b5019e7b4fe316d43a1"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:44:54</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>72fc2bfe47c15b5019e7b4fe316d43a1</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>par_dashboard_widget_72fc2bfe47c15b5019e7b4fe316d43a1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:44:54</sys_updated_on><visualization/><w>12</w><widget_props>{"filterPerMetric":[],"refreshFrequency":null}</widget_props><x>12</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+<payload_hash>413167880</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>28d9d94f47019b5019e7b4fe316d43e7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e9393530000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Widget</type>
+<update_domain>global</update_domain>
+<update_guid>72fc2bfef9c15b509144725d80580fa4</update_guid>
+<update_guid_history>72fc2bfef9c15b509144725d80580fa4:413167880</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_report_57b9ab3a47c15b5019e7b4fe316d438c</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_report"><sys_report action="INSERT_OR_UPDATE"><active>true</active><additional_groupby/><aggregate>COUNT</aggregate><aggregation_source>no_override</aggregation_source><allow_data_label_overlap>false</allow_data_label_overlap><apply_alias>false</apply_alias><axis_max_color display_value="UI14 Blue Light">b0d449b3d7332100fa6c0c12ce610383</axis_max_color><axis_min_color display_value="White">65b303c7a9fe3dba00629aff95ee3597</axis_min_color><bar_unstack>false</bar_unstack><calendar/><certified>false</certified><chart_background_color/><chart_border_color/><chart_border_radius>0</chart_border_radius><chart_border_width>1</chart_border_width><chart_height>450</chart_height><chart_size>large</chart_size><chart_subtitle/><chart_subtitle_color/><chart_subtitle_size>14</chart_subtitle_size><chart_subtitle_style>normal</chart_subtitle_style><chart_title/><chart_title_color display_value="Black">65b30218a9fe3dba0120df8611520d97</chart_title_color><chart_title_size>16</chart_title_size><chart_title_style>normal</chart_title_style><chart_title_x_position>0</chart_title_x_position><chart_title_y_position>0</chart_title_y_position><chart_width>600</chart_width><color display_value="Default Color">de699435d7033100b4964ebfae610331</color><color_palette display_value="Default UI14">aa558ab3d7732100fa6c0c12ce610377</color_palette><colors/><column/><compute_percent>aggregate</compute_percent><content/><created_by_user display_value="Vivek Administrator">6816f79cc0a8016401c5a33be04be441</created_by_user><custom_chart_size>false</custom_chart_size><custom_chart_title_position>false</custom_chart_title_position><custom_config>{"transforms":[{"transform":{"transform":"Reference","name":"chart-subjects"}}]}</custom_config><decimal_precision>2</decimal_precision><description/><direction>minimize</direction><display_column_lines>false</display_column_lines><display_grid>false</display_grid><display_row_lines>false</display_row_lines><donut_width_percent>30</donut_width_percent><end_time/><exp_report_attrs>true</exp_report_attrs><field>u_request_type</field><field_list>number,priority,state,assigned_to,short_description,sys_class_name</field_list><filter/><formatting_configuration>{"table":"incident","stringFormattingProperties":{},"durationFormattingProperties":{},"dateFormattingProperties":{},"numberFormattingProperties":{}}</formatting_configuration><from/><funnel_neck_percent>30</funnel_neck_percent><gauge_autoscale>true</gauge_autoscale><group/><import_table/><interval>year</interval><is_published>false</is_published><is_real_time>false</is_real_time><is_scheduled>false</is_scheduled><legend_align_columns>true</legend_align_columns><legend_background_color/><legend_border_color/><legend_border_radius>0</legend_border_radius><legend_border_width>1</legend_border_width><legend_horizontal_alignment>center</legend_horizontal_alignment><legend_items_left_align>false</legend_items_left_align><legend_vertical_alignment>bottom</legend_vertical_alignment><list_ui_view/><location_field/><lower_limit/><macroponent/><map display_value="World">93b8a3a2d7101200bd4a4ebfae61033a</map><map_source/><name/><no_bulk_migration>false</no_bulk_migration><orderby_list/><other_threshold>-2</other_threshold><others>true</others><page_hdrftr/><pivot_expanded>true</pivot_expanded><properties/><report_drilldown/><report_source/><requested_by/><required_translations/><roles/><row/><sc_groupby_item_id/><sc_groupby_variable_id/><sc_stackby_item_id/><sc_stackby_variable_id/><score_color display_value="Black">65b30218a9fe3dba0120df8611520d97</score_color><series_name_text/><set_color>one_color</set_color><show_chart_border>false</show_chart_border><show_chart_data_label>false</show_chart_data_label><show_chart_title>report</show_chart_title><show_chart_total>false</show_chart_total><show_data_label_position_middle>false</show_data_label_position_middle><show_empty>false</show_empty><show_geographical_label>false</show_geographical_label><show_legend>true</show_legend><show_legend_border>false</show_legend_border><show_marker>false</show_marker><show_zero>false</show_zero><source_type>table</source_type><start_time/><style_config/><sumfield/><sys_class_name>sys_report</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:30:45</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>57b9ab3a47c15b5019e7b4fe316d438c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>TechNova Requests by Type</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_report_57b9ab3a47c15b5019e7b4fe316d438c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:30:45</sys_updated_on><table>u_technova_asset_request</table><title>TechNova Requests by Type</title><title_horizontal_alignment>center</title_horizontal_alignment><title_vertical_alignment>top</title_vertical_alignment><to/><trend_field/><type>bar</type><upper_limit/><use_color_heatmap>false</use_color_heatmap><use_null_in_trend>false</use_null_in_trend><user>6816f79cc0a8016401c5a33be04be441</user><x_axis_allow_decimals>true</x_axis_allow_decimals><x_axis_display_grid>false</x_axis_display_grid><x_axis_grid_color display_value="LightGrey">65b30308a9fe3dba01ebaa03e87e7cd3</x_axis_grid_color><x_axis_grid_dotted>false</x_axis_grid_dotted><x_axis_grid_width>1</x_axis_grid_width><x_axis_label_bold>false</x_axis_label_bold><x_axis_label_color/><x_axis_label_size>11</x_axis_label_size><x_axis_label_tilt>0</x_axis_label_tilt><x_axis_opposite>false</x_axis_opposite><x_axis_title/><x_axis_title_bold>true</x_axis_title_bold><x_axis_title_color display_value="Black">65b30218a9fe3dba0120df8611520d97</x_axis_title_color><x_axis_title_size>12</x_axis_title_size><y_axis_allow_decimals>true</y_axis_allow_decimals><y_axis_display_grid>true</y_axis_display_grid><y_axis_from/><y_axis_grid_color display_value="LightGrey">65b30308a9fe3dba01ebaa03e87e7cd3</y_axis_grid_color><y_axis_grid_dotted>false</y_axis_grid_dotted><y_axis_grid_width>1</y_axis_grid_width><y_axis_label_bold>false</y_axis_label_bold><y_axis_label_color/><y_axis_label_size>11</y_axis_label_size><y_axis_label_tilt>0</y_axis_label_tilt><y_axis_opposite>false</y_axis_opposite><y_axis_title/><y_axis_title_bold>true</y_axis_title_bold><y_axis_title_color display_value="Black">65b30218a9fe3dba0120df8611520d97</y_axis_title_color><y_axis_title_size>12</y_axis_title_size><y_axis_to/></sys_report></record_update>]]></payload>
+<payload_hash>2000358699</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>2cd9d94f47019b5019e7b4fe316d43e8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e869c520000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table>u_technova_asset_request</table>
+<target_name>TechNova Requests by Type</target_name>
+<type>Report</type>
+<update_domain>global</update_domain>
+<update_guid>9fb9637aacc15b50b5e0db08d0818b45</update_guid>
+<update_guid_history>9fb9637aacc15b50b5e0db08d0818b45:2000358699,d7b9637a6cc15b501e57472911028542:1022240813,17b9637a08c15b5083a6f9573fa5413f:2000358699</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_report_cf19aff647c15b5019e7b4fe316d438f</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_report"><sys_report action="INSERT_OR_UPDATE"><active>true</active><additional_groupby/><aggregate>COUNT</aggregate><aggregation_source>no_override</aggregation_source><allow_data_label_overlap>false</allow_data_label_overlap><apply_alias>false</apply_alias><axis_max_color display_value="UI14 Blue Light">b0d449b3d7332100fa6c0c12ce610383</axis_max_color><axis_min_color display_value="White">65b303c7a9fe3dba00629aff95ee3597</axis_min_color><bar_unstack>false</bar_unstack><calendar/><certified>false</certified><chart_background_color/><chart_border_color/><chart_border_radius>0</chart_border_radius><chart_border_width>1</chart_border_width><chart_height>450</chart_height><chart_size>large</chart_size><chart_subtitle/><chart_subtitle_color/><chart_subtitle_size>14</chart_subtitle_size><chart_subtitle_style>normal</chart_subtitle_style><chart_title/><chart_title_color display_value="Black">65b30218a9fe3dba0120df8611520d97</chart_title_color><chart_title_size>16</chart_title_size><chart_title_style>normal</chart_title_style><chart_title_x_position>0</chart_title_x_position><chart_title_y_position>0</chart_title_y_position><chart_width>600</chart_width><color display_value="Default Color">de699435d7033100b4964ebfae610331</color><color_palette display_value="Default UI14">aa558ab3d7732100fa6c0c12ce610377</color_palette><colors/><column/><compute_percent>aggregate</compute_percent><content/><created_by_user display_value="Vivek Administrator">6816f79cc0a8016401c5a33be04be441</created_by_user><custom_chart_size>false</custom_chart_size><custom_chart_title_position>false</custom_chart_title_position><custom_config>{"transforms":[{"transform":{"transform":"Reference","name":"chart-subjects"}}]}</custom_config><decimal_precision>2</decimal_precision><description/><direction>minimize</direction><display_column_lines>false</display_column_lines><display_grid>false</display_grid><display_row_lines>false</display_row_lines><donut_width_percent>30</donut_width_percent><end_time/><exp_report_attrs>true</exp_report_attrs><field>state</field><field_list>number,priority,state,assigned_to,short_description,sys_class_name</field_list><filter/><formatting_configuration>{"table":"incident","stringFormattingProperties":{},"durationFormattingProperties":{},"dateFormattingProperties":{},"numberFormattingProperties":{}}</formatting_configuration><from/><funnel_neck_percent>30</funnel_neck_percent><gauge_autoscale>true</gauge_autoscale><group/><import_table/><interval>year</interval><is_published>false</is_published><is_real_time>false</is_real_time><is_scheduled>false</is_scheduled><legend_align_columns>true</legend_align_columns><legend_background_color/><legend_border_color/><legend_border_radius>0</legend_border_radius><legend_border_width>1</legend_border_width><legend_horizontal_alignment>center</legend_horizontal_alignment><legend_items_left_align>false</legend_items_left_align><legend_vertical_alignment>bottom</legend_vertical_alignment><list_ui_view/><location_field/><lower_limit/><macroponent/><map display_value="World">93b8a3a2d7101200bd4a4ebfae61033a</map><map_source/><name/><no_bulk_migration>false</no_bulk_migration><orderby_list/><other_threshold>-2</other_threshold><others>true</others><page_hdrftr/><pivot_expanded>true</pivot_expanded><properties/><report_drilldown/><report_source/><requested_by/><required_translations/><roles/><row/><sc_groupby_item_id/><sc_groupby_variable_id/><sc_stackby_item_id/><sc_stackby_variable_id/><score_color display_value="Black">65b30218a9fe3dba0120df8611520d97</score_color><series_name_text/><set_color>color_palette</set_color><show_chart_border>false</show_chart_border><show_chart_data_label>false</show_chart_data_label><show_chart_title>report</show_chart_title><show_chart_total>false</show_chart_total><show_data_label_position_middle>false</show_data_label_position_middle><show_empty>false</show_empty><show_geographical_label>false</show_geographical_label><show_legend>true</show_legend><show_legend_border>false</show_legend_border><show_marker>false</show_marker><show_zero>false</show_zero><source_type>table</source_type><start_time/><style_config/><sumfield/><sys_class_name>sys_report</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:28:00</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>cf19aff647c15b5019e7b4fe316d438f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>TechNova Requests by State</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_report_cf19aff647c15b5019e7b4fe316d438f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:28:00</sys_updated_on><table>u_technova_asset_request</table><title>TechNova Requests by State</title><title_horizontal_alignment>center</title_horizontal_alignment><title_vertical_alignment>top</title_vertical_alignment><to/><trend_field/><type>donut</type><upper_limit/><use_color_heatmap>false</use_color_heatmap><use_null_in_trend>false</use_null_in_trend><user>6816f79cc0a8016401c5a33be04be441</user><x_axis_allow_decimals>true</x_axis_allow_decimals><x_axis_display_grid>false</x_axis_display_grid><x_axis_grid_color display_value="LightGrey">65b30308a9fe3dba01ebaa03e87e7cd3</x_axis_grid_color><x_axis_grid_dotted>false</x_axis_grid_dotted><x_axis_grid_width>1</x_axis_grid_width><x_axis_label_bold>false</x_axis_label_bold><x_axis_label_color/><x_axis_label_size>11</x_axis_label_size><x_axis_label_tilt>0</x_axis_label_tilt><x_axis_opposite>false</x_axis_opposite><x_axis_title/><x_axis_title_bold>true</x_axis_title_bold><x_axis_title_color display_value="Black">65b30218a9fe3dba0120df8611520d97</x_axis_title_color><x_axis_title_size>12</x_axis_title_size><y_axis_allow_decimals>true</y_axis_allow_decimals><y_axis_display_grid>true</y_axis_display_grid><y_axis_from/><y_axis_grid_color display_value="LightGrey">65b30308a9fe3dba01ebaa03e87e7cd3</y_axis_grid_color><y_axis_grid_dotted>false</y_axis_grid_dotted><y_axis_grid_width>1</y_axis_grid_width><y_axis_label_bold>false</y_axis_label_bold><y_axis_label_color/><y_axis_label_size>11</y_axis_label_size><y_axis_label_tilt>0</y_axis_label_tilt><y_axis_opposite>false</y_axis_opposite><y_axis_title/><y_axis_title_bold>true</y_axis_title_bold><y_axis_title_color display_value="Black">65b30218a9fe3dba0120df8611520d97</y_axis_title_color><y_axis_title_size>12</y_axis_title_size><y_axis_to/></sys_report></record_update>]]></payload>
+<payload_hash>1710863008</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>60d9d94f47019b5019e7b4fe316d43e9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e8418df0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table>u_technova_asset_request</table>
+<target_name>TechNova Requests by State</target_name>
+<type>Report</type>
+<update_domain>global</update_domain>
+<update_guid>0b19aff64ec15b50c1641062c57191b5</update_guid>
+<update_guid_history>0b19aff64ec15b50c1641062c57191b5:1710863008,cf19aff6b4c15b50854b48699584e9af:-138392979,4b19aff6d7c15b502f283e12e2b9bdab:1710863008</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_canvas_2e0a2f7a47c15b5019e7b4fe316d436f</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas"><par_dashboard_canvas action="INSERT_OR_UPDATE"><dashboard display_value="TechNova IT Asset Overview">260a2f3a47c15b5019e7b4fe316d43d4</dashboard><dashboard_tab/><layout>[]</layout><sys_class_name>par_dashboard_canvas</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:32:03</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>2e0a2f7a47c15b5019e7b4fe316d436f</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>par_dashboard_canvas_2e0a2f7a47c15b5019e7b4fe316d436f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:32:03</sys_updated_on></par_dashboard_canvas></record_update>]]></payload>
+<payload_hash>-1477868746</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>64d9d94f47019b5019e7b4fe316d43e4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e87cf4f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Page Canvas</type>
+<update_domain>global</update_domain>
+<update_guid>ea0a2f7a0ec15b5079d18948684a6972</update_guid>
+<update_guid_history>ea0a2f7a0ec15b5079d18948684a6972:-1477868746</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_canvas_66fc2bfe47c15b5019e7b4fe316d4396</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas"><par_dashboard_canvas action="INSERT_OR_UPDATE"><dashboard display_value="TechNova IT Asset Overview">260a2f3a47c15b5019e7b4fe316d43d4</dashboard><dashboard_tab display_value="TechNova Requests by Type">e6fc2bfe47c15b5019e7b4fe316d4392</dashboard_tab><layout>[]</layout><sys_class_name>par_dashboard_canvas</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:44:54</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>66fc2bfe47c15b5019e7b4fe316d4396</sys_id><sys_mod_count>1</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>par_dashboard_canvas_66fc2bfe47c15b5019e7b4fe316d4396</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:44:55</sys_updated_on></par_dashboard_canvas></record_update>]]></payload>
+<payload_hash>313233217</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>64d9d94f47019b5019e7b4fe316d43e5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e9393cc0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Page Canvas</type>
+<update_domain>global</update_domain>
+<update_guid>b2fc2bfe2ec15b503827af32463124af</update_guid>
+<update_guid_history>b2fc2bfe2ec15b503827af32463124af:313233217,6efc2bfec7c15b5081f8e34721147a98:-329323019</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_tab_e6fc2bfe47c15b5019e7b4fe316d4392</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab"><par_dashboard_tab action="INSERT_OR_UPDATE"><active>true</active><background_color/><dashboard display_value="TechNova IT Asset Overview">260a2f3a47c15b5019e7b4fe316d43d4</dashboard><name>TechNova Requests by Type</name><order>1</order><sys_class_name>par_dashboard_tab</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:44:54</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>e6fc2bfe47c15b5019e7b4fe316d4392</sys_id><sys_mod_count>0</sys_mod_count><sys_name>TechNova Requests by Type</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>par_dashboard_tab_e6fc2bfe47c15b5019e7b4fe316d4392</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:44:54</sys_updated_on></par_dashboard_tab></record_update>]]></payload>
+<payload_hash>1317304104</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>68d9d94f47019b5019e7b4fe316d43e6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e9390270000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table/>
+<target_name>TechNova Requests by Type</target_name>
+<type>PAR Dashboard Tab</type>
+<update_domain>global</update_domain>
+<update_guid>aafc2bfee3c15b50c1ba80778c93f294</update_guid>
+<update_guid_history>aafc2bfee3c15b50c1ba80778c93f294:1317304104</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_widget_e2fc2bfe47c15b5019e7b4fe316d439b</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">aa0a2f7a47c15b5019e7b4fe316d4379</canvas><component display_value="Donut">a2b0596cec6b9d49dd1ff9bf76b5084b</component><component_props>{"configVersion":"30.0.14","showDataLabels":false,"dataLabelsType":"both","truncationType":"end","showRegister":true,"registerPosition":"bottom","registerOrientation":"horizontal","showRegisterOnSameLine":false,"showRegisterValue":false,"legendHorizontalAlignment":"center","legendExpandToFit":false,"showRegisterPercentage":false,"showPercentageOfTotalInTooltip":true,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"TechNova Asset Request","sourceType":"table","tableOrViewName":"u_technova_asset_request","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV1X3RlY2hub3ZhX2Fzc2V0X3JlcXVlc3QxNzk3MTUxMzM1Mjc4","dataCategories":["trend","group","simple"]}],"showHeader":true,"supportsTableView":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV1X3RlY2hub3ZhX2Fzc2V0X3JlcXVlc3QxNzk3MTUxMzM1Mjc4","id":"eb8bc3e7-808c-48f5-b716-3dcdb3a98da3","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV1X3RlY2hub3ZhX2Fzc2V0X3JlcXVlc3QxNzk3MTUxMzM1Mjc4","groupByField":"state","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"filterPerMetric":[],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"showTotalValue":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"12e2570f680ed8","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"periodOverPeriod":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"showExtendedErrorMessages":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{}}</component_props><h>12</h><name/><required_translations>[{"comment":"","message":"TechNova Asset Request","code":"PAR_DASHBOARD.aa0a2f7a47c15b5019e7b4fe316d4379.e2fc2bfe47c15b5019e7b4fe316d439b"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.aa0a2f7a47c15b5019e7b4fe316d4379.e2fc2bfe47c15b5019e7b4fe316d439b"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.aa0a2f7a47c15b5019e7b4fe316d4379.e2fc2bfe47c15b5019e7b4fe316d439b"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:44:54</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>e2fc2bfe47c15b5019e7b4fe316d439b</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>par_dashboard_widget_e2fc2bfe47c15b5019e7b4fe316d439b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:44:54</sys_updated_on><visualization/><w>12</w><widget_props>{"filterPerMetric":[],"refreshFrequency":null}</widget_props><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+<payload_hash>-2096003454</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>6cd9d94f47019b5019e7b4fe316d43e7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e93931f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Widget</type>
+<update_domain>global</update_domain>
+<update_guid>36fc2bfe9ec15b504a77a8a2d727c79f</update_guid>
+<update_guid_history>36fc2bfe9ec15b504a77a8a2d727c79f:-2096003454</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_widget_fafc2bfe47c15b5019e7b4fe316d43a5</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">66fc2bfe47c15b5019e7b4fe316d4396</canvas><component display_value="Donut">a2b0596cec6b9d49dd1ff9bf76b5084b</component><component_props>{"configVersion":"30.0.14","showDataLabels":false,"dataLabelsType":"both","truncationType":"end","showRegister":true,"registerPosition":"bottom","registerOrientation":"horizontal","showRegisterOnSameLine":false,"showRegisterValue":false,"legendHorizontalAlignment":"center","legendExpandToFit":false,"showRegisterPercentage":false,"showPercentageOfTotalInTooltip":true,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"TechNova Asset Request","sourceType":"table","tableOrViewName":"u_technova_asset_request","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV1X3RlY2hub3ZhX2Fzc2V0X3JlcXVlc3QxNzk3MTUxMDUzNDM1","dataCategories":["trend","group","simple"]}],"showHeader":false,"supportsTableView":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV1X3RlY2hub3ZhX2Fzc2V0X3JlcXVlc3QxNzk3MTUxMDUzNDM1","id":"06e9f721-4c12-4b6f-a426-8b1d2a92923a","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV1X3RlY2hub3ZhX2Fzc2V0X3JlcXVlc3QxNzk3MTUxMDUzNDM1","groupByField":"state","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"filterPerMetric":[],"headerColor":null,"titleColor":null,"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"showTotalValue":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"ce3a79972c4908","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"periodOverPeriod":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"showExtendedErrorMessages":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{},"originalShowHeader":true}</component_props><h>12</h><name/><required_translations>[{"comment":"","message":"TechNova Asset Request","code":"PAR_DASHBOARD.66fc2bfe47c15b5019e7b4fe316d4396.fafc2bfe47c15b5019e7b4fe316d43a5"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.66fc2bfe47c15b5019e7b4fe316d4396.fafc2bfe47c15b5019e7b4fe316d43a5"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.66fc2bfe47c15b5019e7b4fe316d4396.fafc2bfe47c15b5019e7b4fe316d43a5"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:44:55</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>fafc2bfe47c15b5019e7b4fe316d43a5</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>par_dashboard_widget_fafc2bfe47c15b5019e7b4fe316d43a5</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:44:55</sys_updated_on><visualization/><w>12</w><widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerColor":null,"titleColor":null}</widget_props><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+<payload_hash>1806868446</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>a0d9d94f47019b5019e7b4fe316d43e8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e9393970000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Widget</type>
+<update_domain>global</update_domain>
+<update_guid>fafc2bfee5c15b5023f0099394ff55a8</update_guid>
+<update_guid_history>fafc2bfee5c15b5023f0099394ff55a8:1806868446</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_report_users_groups_1bb9ab3a47c15b5019e7b4fe316d438d</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_users_groups"><sys_report_users_groups action="INSERT_OR_UPDATE"><group_id/><report_id display_value="">57b9ab3a47c15b5019e7b4fe316d438c</report_id><sys_class_name>sys_report_users_groups</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:30:45</sys_created_on><sys_id>1bb9ab3a47c15b5019e7b4fe316d438d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>57b9ab3a47c15b5019e7b4fe316d438c</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_report_users_groups_1bb9ab3a47c15b5019e7b4fe316d438d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:30:45</sys_updated_on><user_id display_value="Vivek Administrator">6816f79cc0a8016401c5a33be04be441</user_id></sys_report_users_groups></record_update>]]></payload>
+<payload_hash>254869317</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>a4d9d94f47019b5019e7b4fe316d43e9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e869bd90000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table/>
+<target_name>57b9ab3a47c15b5019e7b4fe316d438c</target_name>
+<type>Report Users and Groups</type>
+<update_domain>global</update_domain>
+<update_guid>1bb9637ac7c15b501178eeed3f6fb638</update_guid>
+<update_guid_history>1bb9637ac7c15b501178eeed3f6fb638:254869317</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_canvas_aa0a2f7a47c15b5019e7b4fe316d4379</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas"><par_dashboard_canvas action="INSERT_OR_UPDATE"><dashboard display_value="TechNova IT Asset Overview">260a2f3a47c15b5019e7b4fe316d43d4</dashboard><dashboard_tab display_value="New Tab 3">6e0a2f7a47c15b5019e7b4fe316d4374</dashboard_tab><layout>[]</layout><sys_class_name>par_dashboard_canvas</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:32:03</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>aa0a2f7a47c15b5019e7b4fe316d4379</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>par_dashboard_canvas_aa0a2f7a47c15b5019e7b4fe316d4379</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:32:03</sys_updated_on></par_dashboard_canvas></record_update>]]></payload>
+<payload_hash>1593335817</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>a8d9d94f47019b5019e7b4fe316d43e5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e87cfa50000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Page Canvas</type>
+<update_domain>global</update_domain>
+<update_guid>a20a2f7a23c15b50d35d58e6f5a9267c</update_guid>
+<update_guid_history>a20a2f7a23c15b50d35d58e6f5a9267c:1593335817</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_user_metadata_6e0a2f7a47c15b5019e7b4fe316d4369</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_user_metadata"><par_dashboard_user_metadata action="INSERT_OR_UPDATE"><background_color/><cache_expiration_time>24</cache_expiration_time><card_bg_image/><created_by_user display_value="Vivek Administrator">6816f79cc0a8016401c5a33be04be441</created_by_user><created_on>2026-12-13 08:32:03</created_on><dashboard display_value="TechNova IT Asset Overview">260a2f3a47c15b5019e7b4fe316d43d4</dashboard><edit_locked/><enable_data_cache>false</enable_data_cache><include_custom_insights>true</include_custom_insights><include_insight_sentiment>true</include_insight_sentiment><include_key_contributors>true</include_key_contributors><include_kpi_signals>true</include_kpi_signals><include_predictive_target>true</include_predictive_target><include_predictive_thresholds>true</include_predictive_thresholds><include_process_mining>true</include_process_mining><include_severity>true</include_severity><include_target>true</include_target><include_thresholds>true</include_thresholds><include_trends>true</include_trends><include_widget_notification>true</include_widget_notification><last_deactivated_on/><last_updated_on>2026-12-13 08:44:55</last_updated_on><po_project_id_list>[]</po_project_id_list><refresh_information>false</refresh_information><refresh_interval/><requested_by_user/><schedule_repetition>false</schedule_repetition><show_ai_insights_panel>true</show_ai_insights_panel><show_ai_summary>true</show_ai_summary><show_insights_panel>true</show_insights_panel><sys_class_name>par_dashboard_user_metadata</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:32:03</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>6e0a2f7a47c15b5019e7b4fe316d4369</sys_id><sys_mod_count>1</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>par_dashboard_user_metadata_6e0a2f7a47c15b5019e7b4fe316d4369</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:44:55</sys_updated_on><updated_by_user display_value="Vivek Administrator">6816f79cc0a8016401c5a33be04be441</updated_by_user><use_custom_tab_colors>false</use_custom_tab_colors><widgets_margin>$now-global-space--sm</widgets_margin></par_dashboard_user_metadata></record_update>]]></payload>
+<payload_hash>-231348880</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>acd9d94f47019b5019e7b4fe316d43e6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e9394be0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Metadata</type>
+<update_domain>global</update_domain>
+<update_guid>b2fc2bfe2bc15b5076c5b83922f251bb</update_guid>
+<update_guid_history>b2fc2bfe2bc15b5076c5b83922f251bb:-231348880,ae0a2f7aecc15b50eb0eec1da40a136d:-1283683574</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_visibility_620a2f7a47c15b5019e7b4fe316d437e</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_visibility"><par_dashboard_visibility action="INSERT_OR_UPDATE"><dashboard display_value="TechNova IT Asset Overview">260a2f3a47c15b5019e7b4fe316d43d4</dashboard><experience display_value="Platform Analytics">08c73d60537101100834ddeeff7b1287</experience><sys_class_name>par_dashboard_visibility</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:32:04</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>620a2f7a47c15b5019e7b4fe316d437e</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>par_dashboard_visibility_620a2f7a47c15b5019e7b4fe316d437e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:32:04</sys_updated_on></par_dashboard_visibility></record_update>]]></payload>
+<payload_hash>283442676</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>e0d9d94f47019b5019e7b4fe316d43e7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e87cfdd0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Visibility</type>
+<update_domain>global</update_domain>
+<update_guid>e20a2f7aafc15b506aa68a4be9bf8f81</update_guid>
+<update_guid_history>e20a2f7aafc15b506aa68a4be9bf8f81:283442676</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sysevent_email_action_ee52ab3a47815b5019e7b4fe316d43fb</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sysevent_email_action"&gt;&lt;sysevent_email_action action="INSERT_OR_UPDATE"&gt;&lt;action_insert&gt;false&lt;/action_insert&gt;&lt;action_update&gt;false&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_condition/&gt;&lt;affected_field_on_event/&gt;&lt;category display_value="Uncategorized" name="Uncategorized"&gt;c97d83137f4432005f58108c3ffa917a&lt;/category&gt;&lt;collection&gt;u_technova_asset_request&lt;/collection&gt;&lt;condition/&gt;&lt;content_type&gt;text/html&lt;/content_type&gt;&lt;default_digest&gt;false&lt;/default_digest&gt;&lt;default_interval/&gt;&lt;description/&gt;&lt;digest_from/&gt;&lt;digest_html/&gt;&lt;digest_reply_to/&gt;&lt;digest_separator_html&gt;&lt;![CDATA[&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/digest_separator_html&gt;&lt;digest_separator_text&gt;&lt;![CDATA[\n--------------------------------------------------------------------------------\n]]&gt;&lt;/digest_separator_text&gt;&lt;digest_subject/&gt;&lt;digest_template/&gt;&lt;digest_text/&gt;&lt;digest_type&gt;single&lt;/digest_type&gt;&lt;digestable&gt;false&lt;/digestable&gt;&lt;enable_dynamic_translation&gt;false&lt;/enable_dynamic_translation&gt;&lt;event_name&gt;u_technova.asset.approved&lt;/event_name&gt;&lt;event_parm_1&gt;false&lt;/event_parm_1&gt;&lt;event_parm_2&gt;false&lt;/event_parm_2&gt;&lt;exclude_delegates&gt;false&lt;/exclude_delegates&gt;&lt;force_delivery&gt;false&lt;/force_delivery&gt;&lt;from/&gt;&lt;generation_type&gt;event&lt;/generation_type&gt;&lt;importance/&gt;&lt;include_attachments&gt;false&lt;/include_attachments&gt;&lt;item&gt;event.parm1&lt;/item&gt;&lt;item_table/&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;message/&gt;&lt;message_html&gt;&lt;![CDATA[&lt;p&gt;&amp;lt;p&amp;gt;Welcome,&amp;lt;/p&amp;gt;&lt;br&gt;&amp;lt;p&amp;gt;Your New Asset Request (&amp;lt;b&amp;gt;${number}&amp;lt;/b&amp;gt;)&amp;nbsp;It has been approved by the manager, and its current status is...&lt;/p&gt;
+&lt;p&gt;&amp;lt;b&amp;gt;${state}&amp;lt;/b&amp;gt; आहे.&amp;lt;/p&amp;gt;&lt;br&gt;&amp;lt;p&amp;gt;धन्यवाद,&amp;lt;br/&amp;gt;TechNova IT Support Team&amp;lt;/p&amp;gt;&lt;/p&gt;]]&gt;&lt;/message_html&gt;&lt;message_list/&gt;&lt;message_text/&gt;&lt;name&gt;TechNova Asset Approved Notification&lt;/name&gt;&lt;omit_watermark&gt;false&lt;/omit_watermark&gt;&lt;order&gt;100&lt;/order&gt;&lt;push_message_only&gt;false&lt;/push_message_only&gt;&lt;recipient_fields/&gt;&lt;recipient_groups/&gt;&lt;recipient_users/&gt;&lt;reply_to/&gt;&lt;send_self&gt;true&lt;/send_self&gt;&lt;sms_alternate/&gt;&lt;style/&gt;&lt;subject&gt;Asset Request ${number} Approved - TechNova IT&lt;/subject&gt;&lt;subscribable&gt;false&lt;/subscribable&gt;&lt;sys_class_name&gt;sysevent_email_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-13 08:02:20&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;ee52ab3a47815b5019e7b4fe316d43fb&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;TechNova Asset Approved Notification&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sysevent_email_action_ee52ab3a47815b5019e7b4fe316d43fb&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-13 08:02:20&lt;/sys_updated_on&gt;&lt;sys_version&gt;2&lt;/sys_version&gt;&lt;template display_value="Unsubscribe and Preferences"&gt;7ed0481f3b0b2200c869c2c703efc487&lt;/template&gt;&lt;type&gt;email&lt;/type&gt;&lt;weight&gt;0&lt;/weight&gt;&lt;/sysevent_email_action&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1190382654</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>e4d9d94f47019b5019e7b4fe316d43e8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e6c9a6b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table>u_technova_asset_request</table>
+<target_name>TechNova Asset Approved Notification</target_name>
+<type>Notification</type>
+<update_domain>global</update_domain>
+<update_guid>9f336f3e09815b5040fb628cd99b1ffc</update_guid>
+<update_guid_history>9f336f3e09815b5040fb628cd99b1ffc:-1190382654</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_report_users_groups_8319aff647c15b5019e7b4fe316d4391</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_users_groups"><sys_report_users_groups action="INSERT_OR_UPDATE"><group_id/><report_id display_value="">cf19aff647c15b5019e7b4fe316d438f</report_id><sys_class_name>sys_report_users_groups</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:28:00</sys_created_on><sys_id>8319aff647c15b5019e7b4fe316d4391</sys_id><sys_mod_count>0</sys_mod_count><sys_name>cf19aff647c15b5019e7b4fe316d438f</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_report_users_groups_8319aff647c15b5019e7b4fe316d4391</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:28:00</sys_updated_on><user_id display_value="Vivek Administrator">6816f79cc0a8016401c5a33be04be441</user_id></sys_report_users_groups></record_update>]]></payload>
+<payload_hash>-2030825713</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>e8d9d94f47019b5019e7b4fe316d43e9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e8417950000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table/>
+<target_name>cf19aff647c15b5019e7b4fe316d438f</target_name>
+<type>Report Users and Groups</type>
+<update_domain>global</update_domain>
+<update_guid>0719aff697c15b50463c67e98e5b7295</update_guid>
+<update_guid_history>0719aff697c15b50463c67e98e5b7295:-2030825713</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_permission_6e0a2f7a47c15b5019e7b4fe316d4363</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission"><par_dashboard_permission action="INSERT_OR_UPDATE"><can_read>true</can_read><can_share>true</can_share><can_write>true</can_write><dashboard display_value="TechNova IT Asset Overview">260a2f3a47c15b5019e7b4fe316d43d4</dashboard><group/><owner>true</owner><role/><sys_class_name>par_dashboard_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 08:32:03</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>6e0a2f7a47c15b5019e7b4fe316d4363</sys_id><sys_mod_count>0</sys_mod_count><sys_name>260a2f3a47c15b5019e7b4fe316d43d4</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>par_dashboard_permission_6e0a2f7a47c15b5019e7b4fe316d4363</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 08:32:03</sys_updated_on><user display_value="Vivek Administrator">6816f79cc0a8016401c5a33be04be441</user></par_dashboard_permission></record_update>]]></payload>
+<payload_hash>-1492972952</payload_hash>
+<remote_update_set display_value="TechNova IT Asset Management v1.0">acd9d94f47019b5019e7b4fe316d43e3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:40:26</sys_created_on>
+<sys_id>ecd9d94f47019b5019e7b4fe316d43e5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26e87ceed0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 16:40:26</sys_updated_on>
+<table/>
+<target_name>260a2f3a47c15b5019e7b4fe316d43d4</target_name>
+<type>PAR Dashboard Permission</type>
+<update_domain>global</update_domain>
+<update_guid>ee0a2f7a91c15b50e8734cd28d4db067</update_guid>
+<update_guid_history>ee0a2f7a91c15b50e8734cd28d4db067:-1492972952</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
